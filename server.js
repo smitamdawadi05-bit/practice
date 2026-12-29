@@ -30,7 +30,7 @@ let h = http.createServer((req,res)=>{
             ///console.log(data)
         })
     }
-    else if(req.url=='/contact')
+    else if(req.url=='/contact-me')
     {
         console.log(req.url)
         fs.readFile('./contact-me.html','utf8',(err,data)=>{
